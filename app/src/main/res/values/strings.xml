@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">VRPD-19 AAVIN</string>
+    <string name="offline_title">இணைய இணைப்பு இல்லை / No Internet</string>
+    <string name="offline_msg">VRPD-19 கூவாடு MPCS அமைப்பைப் பயன்படுத்த இணைய இணைப்பு தேவை. Please check your connection and try again.</string>
+    <string name="retry_btn">🔄 Retry / மீண்டும் முயற்சிக்கவும்</string>
+</resources>
